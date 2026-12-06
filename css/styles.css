@@ -95,6 +95,7 @@ p { margin: 0 0 1em; }
 .site-header {
   position: sticky; top: 0; z-index: 100;
   background: var(--red); color: var(--white);
+  min-height: 74px; /* reserves space before the script builds the header */
 }
 .header-inner {
   display: flex; align-items: center; justify-content: space-between;
