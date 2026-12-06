@@ -255,11 +255,12 @@ body.menu-open { overflow: hidden; }
 .follow h2 { margin-bottom: 24px; }
 .email-link {
   display: inline-block; margin-top: 8px; color: var(--gold);
-  font-family: var(--head); font-weight: 800; font-size: 22px; letter-spacing: -.5px;
-  text-decoration: none; word-break: break-all; min-height: 44px;
+  font-family: var(--head); font-weight: 800; font-size: 20px; letter-spacing: -.5px;
+  text-decoration: none; overflow-wrap: anywhere; min-height: 44px; padding: 8px 0;
 }
 .email-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-@media (min-width: 821px) { .email-link { font-size: 26px; } }
+@media (min-width: 821px) { .email-link { font-size: 22px; } }
+@media (min-width: 1100px) { .email-link { font-size: 24px; } }
 .social-rows { list-style: none; margin: 0; padding: 0; }
 .social-row {
   display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 20px;

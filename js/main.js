@@ -58,7 +58,15 @@
     }
   });
 
-  $all("[data-email-link]").forEach(function (a) { a.href = mailto; a.textContent = S.email; });
+  $all("[data-email-link]").forEach(function (a) {
+    a.href = mailto;
+    // Allow the address to break before "@" on narrow screens.
+    var at = S.email.indexOf("@");
+    a.textContent = "";
+    a.appendChild(document.createTextNode(S.email.slice(0, at)));
+    a.appendChild(document.createElement("wbr"));
+    a.appendChild(document.createTextNode(S.email.slice(at)));
+  });
 
   // Mobile join button: WhatsApp when set, otherwise email.
   $all("[data-join-link]").forEach(function (a) {
